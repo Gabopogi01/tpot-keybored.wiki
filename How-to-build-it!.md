@@ -1,6 +1,6 @@
 # This is where to build my App!
 
--First, you`ll need to download [Haxe](https://haxe.org), this Source file and [Visual Studio Tools or Visual Studio](https://visualstudio.microsoft.com/vs/older-downloads/) [alt](https://visualstudio.microsoft.com/downloads/)
+-First, you`ll need to download [Haxe](https://haxe.org), this Source file and [Visual Studio Tools or Visual Studio](https://visualstudio.microsoft.com/vs/older-downloads/), [alt](https://visualstudio.microsoft.com/downloads/)
 
 -then Run the buildwindow.bat --dllib to install the Libs
 
