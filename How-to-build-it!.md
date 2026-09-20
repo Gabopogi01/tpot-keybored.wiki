@@ -10,5 +10,5 @@
 -Then lastly, Open ./export/windows/bin/"app".exe!
 
 >[!CAUTION]
->There may be bugs so, Tell on the Issue tab!
->After all its on alpha atp.
+>There may be bugs so, Tell on the Issue tab!<br>
+>After all its on alpha atp.<br>
